@@ -1,36 +1,26 @@
 # Hi, I'm Prashanth 👋
 
-**AI Engineer** building LLM agents, retrieval-augmented generation (RAG) systems, and evaluation pipelines in Python on AWS. Based in Dallas, TX; open to relocation.
+**AI Engineer** at InRhythm. I take AI agents from discovery to production for enterprise clients, mostly in Python on AWS. Based in Dallas, TX.
 
 I like agents with receipts: grounded answers, governed tools, and tests that catch regressions.
 
-- **Now:** AI Engineer at InRhythm (Arula AI), working on LangGraph multi-agent workflows, an MCP server for governed tool access, and evaluation gates in CI/CD.
-- **Previously:** AI Software Engineer at XSignOn, working on hybrid (BM25 + vector) RAG and LLM-as-judge graders calibrated against domain experts.
-- **Education:** M.S. in Computer Science, University of North Texas (May 2025; GPA 3.81).
-- **Certification:** [Claude Certified Architect – Foundations](https://www.credly.com/badges/5b361e22-ca8d-4fe1-a652-1f78a209455c) (Anthropic).
-- **Hackathon:** We Zaap, an LLM-powered interview platform, won a hackathon at UNT.
+- **Now:** multi-agent code review built with Python, Bash and the Claude SDK, and an MCP platform that gives agents controlled access to enterprise tools.
+- **Before:** hybrid retrieval and LLM graders for an AI security product at XSignOn, where grader agreement with domain experts rose from 76% to 89%. I started in banking software at FIS.
+- **Certified:** [Claude Certified Architect – Foundations](https://www.credly.com/badges/5b361e22-ca8d-4fe1-a652-1f78a209455c) and AWS Certified Developer – Associate.
 
-## What I work on
-
-- **Agents:** LangGraph orchestration, tool calling, MCP, human approval, and bounded retries, timeouts, and loops.
-- **RAG:** Embeddings, hybrid retrieval, and answers grounded in source material.
-- **Evaluation:** LLM-as-judge graders, regression evaluations, and CI/CD release gates.
-- **Backend and cloud:** FastAPI, Spring Boot, REST APIs, AWS (Bedrock, ECS, Lambda, S3, RDS, DynamoDB), Docker, and GitHub Actions.
-
-## Featured projects
+## Start here
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [We Zaap](https://github.com/pvs156/We-ZAAPP-) | Hackathon-winning mock interview platform with generated questions, voice interaction, and feedback. | Python, Flask, OpenAI/Whisper, SQLAlchemy |
-| [GroundedGate](https://github.com/pvs156/grounded-gate) | Evidence-grounded agent with citation checks, deterministic validation gates, and an offline regression suite. | Python, FastAPI, Next.js, Anthropic SDK |
+| [Casework](https://github.com/pvs156/casework) | A support desk run by agents. They check orders and payments against policy, and every simulated refund needs a human to approve it. | Python, LangGraph, MCP, Next.js |
+| [Dispute assistant](https://github.com/pvs156/AgenticRag_Eval) | Answers card and account dispute questions from the text of Regulations E and Z. Deadlines are computed by tested code, and an eval gate runs on every pull request. | Python, LangGraph, FastAPI, Next.js |
+| [Poiara](https://poiara.prashanthpvs862.workers.dev) (live) | Describe a desk robot in plain words and get its 3D-printable body, wiring and compiled firmware. [Code](https://github.com/pvs156/Poiara) | TypeScript, Next.js, ESP32 |
+| [GroundedGate](https://github.com/pvs156/grounded-gate) | Checks every quote against its source, then releases, blocks or abstains. | Python, FastAPI, Next.js |
 
-## Tech stack
+## Tools I use
 
-**Languages:** Python · Java · JavaScript · SQL  
-**AI:** Anthropic Claude API/SDK · Amazon Bedrock · LangGraph · LangChain · MCP  
-**Web and backend:** FastAPI · Spring Boot · React · Next.js  
-**Cloud and DevOps:** AWS · Docker · GitHub Actions
+**Agents:** Claude SDK, LangGraph, MCP, Amazon Bedrock  
+**Backend:** Python, FastAPI, PostgreSQL, React, TypeScript  
+**Quality and delivery:** evals, Langfuse, DeepEval, Docker, GitHub Actions, AWS
 
-## Contact
-
-[Portfolio](https://venkatasaiprashanthpilla.framer.website/) · [LinkedIn](https://linkedin.com/in/venkatasaiprashanth) · [Email](mailto:venkatasaiprashanthpilla@gmail.com)
+[Website](https://venkatasaiprashanthpilla.com) · [LinkedIn](https://www.linkedin.com/in/venkatasaiprashanth/) · [Email](mailto:venkatasaiprashanthpilla@gmail.com)
