@@ -12,7 +12,7 @@ I like agents with receipts: grounded answers, governed tools, and tests that ca
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Casework](https://github.com/pvs156/casework) | A support desk run by agents. They check orders and payments against policy, and every simulated refund needs a human to approve it. | Python, LangGraph, MCP, Next.js |
+| [Casework](https://casework-theta.vercel.app) (recorded demo) | A support desk run by agents. They check orders and payments against policy, and every simulated refund needs a human to approve it. [Code](https://github.com/pvs156/casework) | Python, LangGraph, MCP, Next.js |
 | [Dispute assistant](https://github.com/pvs156/AgenticRag_Eval) | Answers card and account dispute questions from the text of Regulations E and Z. Deadlines are computed by tested code, and an eval gate runs on every pull request. | Python, LangGraph, FastAPI, Next.js |
 | [Poiara](https://poiara.prashanthpvs862.workers.dev) (live) | Describe a desk robot in plain words and get its 3D-printable body, wiring and compiled firmware. [Code](https://github.com/pvs156/Poiara) | TypeScript, Next.js, ESP32 |
 | [GroundedGate](https://github.com/pvs156/grounded-gate) | Checks every quote against its source, then releases, blocks or abstains. | Python, FastAPI, Next.js |
